@@ -33,10 +33,10 @@ SaludDigital_2026/
 │   └── promedio_de_montos_por_distrito.png
 │
 ├── ci/
-│   └── job_jenkins1.png ... job_jenkins6.png
+│   └── job_jenkins1.png ... job_jenkins7.png
 │
 ├── git/
-│   └── 1er_commit.png ... 6to_commit.png
+│   └── 1er_commit.png ... 7mo_commit.png
 │
 ├── scripts/
 │   └── 1_Crear_Carpetas.ipynb
@@ -46,6 +46,7 @@ SaludDigital_2026/
 │   └── 5_Loading_MongoDB.ipynb
 │   └── 6_Reportes.ipynb
 │
+├── .env.example
 ├── main.ipynb
 ├── README.md
 ```
@@ -130,7 +131,17 @@ pip install ipykernel nbconvert pandas pymongo matplotlib python-dotenv
 
 Abrir `main.ipynb` en VS Code con el kernel `myenv`, ejecutar la celda e ingresar una opción del menú: de 1 a 6 para una fase, o 7 para ejecutar todo el flujo.
 
-También se puede abrir y ejecutar cada notebook de `scripts/` en orden. Para usar otro servidor de MongoDB, definir `MONGODB_URI` en un archivo `.env`.
+También se puede abrir y ejecutar cada notebook de `scripts/` en orden.
+
+### Conexión a MongoDB
+
+Por defecto se usa MongoDB local y no hace falta configurar nada. Para usar MongoDB Atlas (nube), copiar `.env.example` como `.env` y completar la opción 2:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+El archivo `.env` no se sube al repositorio porque puede contener claves.
 
 ## 🔄 Control de Versiones e Integración Continua
 
