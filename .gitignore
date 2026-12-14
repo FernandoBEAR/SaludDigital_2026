@@ -1,0 +1,14 @@
+# Indicar a git que exluya tales tipos archivo git commit y push
+
+# Entorno Virtual
+myenv/
+venv/
+.env/
+
+# Archivos Temporales
+*.pyc
+_pycache_/
+.DS_Store
+
+# Variables Entorno - Secret
+.env
